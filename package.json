@@ -1,0 +1,19 @@
+{
+  "name": "memfs-gc-pressure-benchmark",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Benchmark V8 GC pressure from retaining many module-sized files in memfs.",
+  "scripts": {
+    "bench": "node bin/run-benchmark.mjs",
+    "bench:quick": "node bin/run-benchmark.mjs --modules=1000 --lines=30 --churn-rounds=20",
+    "bench:target": "node bin/run-benchmark.mjs --modules=40000 --lines=300 --max-old-space-size=4096"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "memfs": "^4.57.6"
+  },
+  "license": "MIT"
+}
